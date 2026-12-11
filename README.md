@@ -6,7 +6,7 @@
 
 ![](https://discuss.logseq.com/uploads/default/original/3X/5/0/50348bb1c8e9332eda8e79b5a913b864e9bdd9a9.jpeg)
 
-为了帮大家避坑，本文精心筛选了 6 款口碑卓越的顶级优质翻墙机场推荐。这些服务同时适配 Android、iOS 等移动端以及 Windows、macOS、Linux 等桌面系统，具备如下核心优势：
+为了帮大家避坑，本文精心筛选了 6 款口碑卓越的老牌顶级优质翻墙机场推荐。这些服务同时适配 Android、iOS 等移动端以及 Windows、macOS、Linux 等桌面系统，具备如下核心优势：
 
 * **协议支持全面**：广泛支持 Shadowsocks (SS)、VMess、VLESS (Reality)、Trojan 以及 Hysteria 2 等现代高效传输协议；
 * **客户端高度兼容**：完美适配 Clash、Clash Verge Rev、Shadowrocket（小火箭）、Stash、Quantumult X、Surge、V2rayN、sing-box 等主流客户端，并支持 Clash 节点一键导入，新手也能快速上手；
@@ -131,4 +131,4 @@ BitzNet是一款主打高速专线与丰富套餐选择的科学上网工具。�
 
 ---
 
-#V2ray机场梯子 #Trojan机场 #Clash节点VPN #翻墙器 #好用的便宜梯子 #翻墙梯子 #高性价比梯子 #稳定梯子推荐 #手机电脑梯子 #外网梯子 #翻墙机场 #机场推荐 #SS/SSR/机场 #VPN梯子 #外贸梯子 #油管梯子 #机场VPN软件 #翻墙软件 #科学上网 #网络梯子 #外贸VPN #TIKTOK直播VPN #网络加速器 #魔法梯子 #AI梯子 #2027翻墙机场 #机场升降器购买 #2027梯子推荐
+#V2ray机场梯子 #Trojan机场 #Clash节点VPN #翻墙器 #好用的便宜梯子 #翻墙梯子 #高性价比梯子 #稳定梯子推荐 #手机电脑梯子 #外网梯子 #翻墙机场 #机场推荐 #SS/SSR/机场 #VPN梯子 #外贸梯子 #油管梯子 #机场VPN软件 #翻墙软件 #科学上网 #网络梯子 #外贸VPN #TIKTOK直播VPN #网络加速器 #魔法梯子 #AI梯子 #2027翻墙机场 #机场梯子购买 #2027梯子推荐
